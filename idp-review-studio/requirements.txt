@@ -1,0 +1,15 @@
+opencv-python-headless
+pillow
+numpy
+pandas
+pytesseract
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+psycopg2-binary
+streamlit
+plotly
+pytest
+httpx
+easyocr
